@@ -47,5 +47,6 @@ next-env.d.ts
 next-env.d.ts
 .env
 
-# Bun
+# Bun & Node Packages
 bun.lockb
+package-lock.json
